@@ -516,6 +516,13 @@
             "link": "http://www.hasslehem.se/",
             "name": "Hässlehem AB",
             "logo": "/images/sponsors/hasslehem.png"
+        },
+        {
+            "premium": false,
+            "date": "2026-11-23",
+            "link": null,
+            "name": "Maren Riedel",
+            "logo": null
         }
     ]
 }
